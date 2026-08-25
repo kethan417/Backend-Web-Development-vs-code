@@ -37,7 +37,7 @@ function streamFile() {
 
 // fs.readFile loads the entire file into memory at once, so memory usage
 // increases as the file gets bigger. A stream moves the file in small chunks,
-// so peak memory stays flat and it is better for large files.
+// so peak memory stays flat and it is better for large Files.
 
 // Run both approaches.
 readWholeFile();
